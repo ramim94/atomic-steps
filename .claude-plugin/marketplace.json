@@ -1,0 +1,20 @@
+{
+  "name": "atomic-steps",
+  "description": "Marketplace for the atomic-steps Claude Code plugin",
+  "owner": {
+    "name": "Mohaimanul Chowdhury",
+    "url": "https://github.com/ramim94"
+  },
+  "plugins": [
+    {
+      "name": "atomic-steps",
+      "description": "Implement a plan one small, reviewable step at a time: Claude shows and explains each diff, answers questions, and waits for you to commit or discard before moving on.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Mohaimanul Chowdhury",
+        "url": "https://github.com/ramim94"
+      }
+    }
+  ]
+}

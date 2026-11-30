@@ -1,0 +1,20 @@
+{
+  "name": "atomic-steps",
+  "description": "Implement a plan one small, reviewable step at a time: Claude shows and explains each diff, answers questions, and waits for you to commit or discard before moving on.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Mohaimanul Chowdhury",
+    "url": "https://github.com/ramim94"
+  },
+  "homepage": "https://github.com/ramim94/atomic-steps",
+  "repository": "https://github.com/ramim94/atomic-steps",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plan-mode",
+    "code-review",
+    "git",
+    "step-by-step",
+    "human-in-the-loop"
+  ]
+}
