@@ -90,7 +90,7 @@ When I approve a plan, execute it with the atomic-steps skill.
 
 ## Works with Superpowers
 
-If you use [Superpowers](https://github.com/obra/superpowers), its `writing-plans` skill gives atomic-steps a good plan to start from. Superpowers' own executors run every task without stopping, so use atomic-steps when you want to review every step yourself.
+**Superpowers is not required.** If you use [Superpowers](https://github.com/obra/superpowers), its `writing-plans` skill gives atomic-steps a good plan to start from. Its executors run every task without stopping, so add the CLAUDE.md line above to make sure atomic-steps handles execution.
 
 ## Status
 
